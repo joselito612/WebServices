@@ -8,8 +8,8 @@ export default function CTA() {
     const StyleButton = "flex gap-2 px-8 py-4 bg-white text-slate-900 rounded-lg text-sm font-medium shadow-md hover:shadow-xl hover:-translate-y-0.5 transition"
 
     const redesSociales = [
-        { id : 1,nombre: 'Linkedin', url: 'https://www.linkedin.com/in/tu-perfil', icon: <FaLinkedin size={20}/> },
-        { id : 2,nombre: 'Github', url: 'https://github.com/tu-perfil', icon: <FaGithub size={20} /> },
+        { id : 1,nombre: 'Linkedin', url: 'https://www.linkedin.com/in/jose-vargas-380012360/', icon: <FaLinkedin size={20}/> },
+        { id : 2,nombre: 'Github', url: 'https://github.com/joselito612', icon: <FaGithub size={20} /> },
         { id : 3,nombre: 'WhatsApp', url: 'https://wa.me/tu-numero', icon: <FaWhatsapp size={20} /> },
 
     ];
